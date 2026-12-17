@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Padiglione — Campagna D&amp;D 5e</title>
+  <style>
+    :root {
+      --bg: #0f1318;
+      --surface: #171d26;
+      --surface-2: #1e2632;
+      --text: #e6ebf2;
+      --muted: #9aa7b8;
+      --accent: #7cc4ff;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top, #1b2430 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    .fog {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse at 20% 10%, rgba(180, 210, 240, 0.06), transparent 50%),
+        radial-gradient(ellipse at 80% 90%, rgba(124, 196, 255, 0.05), transparent 55%);
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+
+    header {
+      text-align: center;
+      padding: 48px 24px;
+      margin-bottom: 32px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      backdrop-filter: blur(8px);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(124, 196, 255, 0.12);
+      border: 1px solid rgba(124, 196, 255, 0.25);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      letter-spacing: 0.06em;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      color: var(--accent);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    li {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    li strong {
+      color: #ffffff;
+    }
+
+    .note {
+      margin-top: 14px;
+      padding: 12px 16px;
+      border-left: 3px solid var(--accent);
+      background: rgba(124, 196, 255, 0.07);
+      border-radius: 0 8px 8px 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 36px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="fog"></div>
+  <main class="container">
+    <header>
+      <div class="badge">Campagna D&amp;D 5e &bull; Giorni Nostri</div>
+      <h1>PADIGLIONE</h1>
+      <p class="subtitle">&ldquo;Un normale paese di provincia. Almeno fino a ieri.&rdquo;</p>
+    </header>
+
+    <section>
+      <h2>1. Il Mondo e l&rsquo;Epoca</h2>
+      <ul>
+        <li>
+          <strong>Dove e Quando:</strong> Siamo a <strong>Padiglione (Tavullia, PU)</strong>, ai <strong>giorni nostri</strong>. Auto, smartphone, bar, il Palacampioni, le Case Popolari, la chiesa di Corpus Domini, la SS744: la geografia e la vita quotidiana sono esattamente quelle che già conoscete.
+        </li>
+        <li>
+          <strong>Urban Fantasy:</strong> Il mondo è popolato da tutte le razze e classi del <strong>Manuale del Giocatore 5e</strong>, perfettamente integrate nella società moderna. È del tutto normale vedere un Nano che gestisce un&rsquo;officina meccanica, un&rsquo;Elfa che lavora al centro diagnostico, un Tiefling dietro al bancone del bar o un Dragonide che fa la spesa.
+        </li>
+        <li>
+          <strong>La Magia oggi:</strong> La magia esiste e convive con la tecnologia. Un incantesimo di guarigione può affiancare il pronto soccorso, un artefice può modificare una centralina o un motore, e un bardo può suonare in piazza o in un locale.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. La Situazione</h2>
+      <p>
+        Da qualche giorno, intorno ai confini di Padiglione, è calata una <strong>nebbia fitta e insolita</strong> che avvolge le strade d&rsquo;accesso e i campi circostanti.
+      </p>
+      <p>
+        Contemporaneamente, <strong>le comunicazioni verso l&rsquo;esterno si sono interrotte</strong>: internet non carica, i social sono muti e le chiamate fuori paese non partono. I telefoni funzionano solo per chiamare o scrivere a chi si trova dentro Padiglione.
+      </p>
+      <p class="note">
+        Nonostante il clima strano e qualche voce nervosa al bar, in paese tutti provano a mandare avanti la solita routine.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Come Vestirsi e Equipaggiamento (Stile Moderno)</h2>
+      <p>
+        Per mantenere l&rsquo;atmosfera dei giorni nostri usando le regole di D&amp;D 5e, adattate l&rsquo;estetica del vostro equipaggiamento senza cambiare le statistiche:
+      </p>
+      <ul>
+        <li>
+          <strong>Armature:</strong> Niente armature medievali scintillanti per andare a prendere il caffè!<br />
+          &bull; <em>Armatura leggera (cuoio / borchiata)</em> &rarr; Giubbotto di pelle rinforzato, giacca da moto con protezioni, cappotto pesante.<br />
+          &bull; <em>Armatura media / pesante</em> &rarr; Giubbotto tattico o antiproiettile sotto la felpa, protezioni nascoste sotto abiti da lavoro.<br />
+          &bull; <em>Senza armatura</em> &rarr; Abiti di tutti i giorni (felpa, jeans, trench, tuta).
+        </li>
+        <li>
+          <strong>Armi e Oggetti:</strong> Portate pure le vostre armi e i vostri focus arcani, ma pensate a come non dare troppo nell&rsquo;occhio in pieno giorno (es. un coltello tattico al posto del pugnale, una mazza ferrata nello zaino, una custodia per strumenti musicali o una borsa da palestra per oggetti più ingombranti).
+        </li>
+        <li>
+          <strong>Oggetti quotidiani:</strong> Uno zaino normale, le chiavi di casa, un portafoglio e uno smartphone (che prende solo in paese).
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Creazione del Personaggio e Stile di Gioco</h2>
+      <ul>
+        <li>
+          <strong>Manuale di riferimento:</strong> Solo <strong>Manuale del Giocatore (PHB) 5E</strong>.
+        </li>
+        <li>
+          <strong>Il vostro ruolo:</strong> Siete liberi di decidere chi siete e come muovervi. Potete essere <strong>abitanti di Padiglione</strong> (con una casa, un lavoro, una famiglia o un giro di conoscenze in paese) oppure <strong>persone di passaggio</strong> rimaste in paese quando è calata la nebbia.
+        </li>
+        <li>
+          <strong>Libertà d&rsquo;azione:</strong> Il paese è vivo e pieno di cose che succedono. Sarete voi a decidere dove andare, con chi parlare e quali problemi affrontare.
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      Padiglione &bull; Campagna D&amp;D 5e, Cose
+    </footer>
+  </main>
+</body>
+</html>
